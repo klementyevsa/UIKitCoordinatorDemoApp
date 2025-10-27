@@ -1,19 +1,19 @@
+////
+////  ViewController.swift
+////  UIKitCoordinatorDemoApp
+////
+////  Created by Сергей Клементьев on 13.10.2025.
+////
 //
-//  ViewController.swift
-//  UIKitCoordinatorDemoApp
+//import UIKit
 //
-//  Created by Сергей Клементьев on 13.10.2025.
+//class ViewController: UIViewController {
 //
-
-import UIKit
-
-class ViewController: UIViewController {
-
-  override func viewDidLoad() {
-    super.viewDidLoad()
-    // Do any additional setup after loading the view.
-  }
-
-
-}
-
+//  override func viewDidLoad() {
+//    super.viewDidLoad()
+//    // Do any additional setup after loading the view.
+//  }
+//
+//
+//}
+//
